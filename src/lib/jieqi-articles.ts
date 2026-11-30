@@ -29,9 +29,25 @@ export type SeasonFood = {
 };
 
 /** 每個節氣嘅時令飲食（只引用已核對嘅《隨息居飲食譜》原文）。 */
-export const JIEQI_FOOD: Record<string, { yue: SeasonFood; cmn: SeasonFood; en: SeasonFood; urls: string[] }> = {
+/** 時令飲食文末連去四時調攝當季／當令飲食頁；只喺該節氣短文顯示時出現。粵語文案按已確認定稿。 */
+export type DietRelated = {
+  lead: { yue: string; cmn: string; en: string };
+  links: { href: string; yue: string; cmn: string; en: string }[];
+};
+
+export const JIEQI_FOOD: Record<string, { yue: SeasonFood; cmn: SeasonFood; en: SeasonFood; urls: string[]; relatedDiet?: DietRelated }> = {
   寒露: {
     urls: ["https://ctext.org/wiki.pl?chapter=903886&if=gb"],
+    relatedDiet: {
+      lead: {
+        yue: "如果想再睇呢個秋天其他時令食材嘅性味同煮法，可以去「四時調攝」嘅秋季食單了解多啲。",
+        cmn: "如果想再看這個秋天其他時令食材的性味與做法，可以到「四時調攝」的秋季食單了解更多。",
+        en: "If you would like to see other autumn seasonal ingredients and how they are prepared, you can learn more on the autumn food list at “Four Seasons Attunement”.",
+      },
+      links: [
+        { href: "https://tcmmacau.github.io/yangsheng/suixi/?season=autumn", yue: "秋季食單", cmn: "秋季食單", en: "Autumn food list" },
+      ],
+    },
     yue: {
       kicker: "時令飲食 · 隨息居",
       intro: "清代王士雄嘅《隨息居飲食譜》，記錄咗好多日常食材嘅性味。秋天梨同百合當造，以下係書中原文，同一個屋企做得到嘅食法。",
@@ -125,6 +141,16 @@ export const JIEQI_FOOD: Record<string, { yue: SeasonFood; cmn: SeasonFood; en: 
   },
   霜降: {
     urls: ["https://ctext.org/wiki.pl?chapter=903886&if=gb", "http://www.wenxue100.com/book_ZhongYi/670_136.thtml"],
+    relatedDiet: {
+      lead: {
+        yue: "如果想再睇呢個秋天其他時令食材嘅性味同煮法，可以去「四時調攝」嘅秋季食單了解多啲。",
+        cmn: "如果想再看這個秋天其他時令食材的性味與做法，可以到「四時調攝」的秋季食單了解更多。",
+        en: "If you would like to see other autumn seasonal ingredients and how they are prepared, you can learn more on the autumn food list at “Four Seasons Attunement”.",
+      },
+      links: [
+        { href: "https://tcmmacau.github.io/yangsheng/suixi/?season=autumn", yue: "秋季食單", cmn: "秋季食單", en: "Autumn food list" },
+      ],
+    },
     yue: {
       kicker: "時令飲食 · 隨息居",
       intro: "清代王士雄嘅《隨息居飲食譜》，記錄咗好多日常食材嘅性味。霜降前後柿當造，鮮柿同柿餅喺書中分開記載，以下係原文，同一個屋企做得到嘅食法。",
@@ -218,6 +244,16 @@ export const JIEQI_FOOD: Record<string, { yue: SeasonFood; cmn: SeasonFood; en: 
   },
   立冬: {
     urls: ["https://ctext.org/wiki.pl?chapter=903886&if=gb", "https://jicheng.tw/tcm/book/%E9%9A%A8%E6%81%AF%E5%B1%85%E9%A3%B2%E9%A3%9F%E8%AD%9C/index.html"],
+    relatedDiet: {
+      lead: {
+        yue: "如果想再睇呢個冬天其他時令食材嘅性味同煮法，可以去「四時調攝」嘅冬季食單了解多啲。",
+        cmn: "如果想再看這個冬天其他時令食材的性味與做法，可以到「四時調攝」的冬季食單了解更多。",
+        en: "If you would like to see other winter seasonal ingredients and how they are prepared, you can learn more on the winter food list at “Four Seasons Attunement”.",
+      },
+      links: [
+        { href: "https://tcmmacau.github.io/yangsheng/suixi/?season=winter", yue: "冬季食單", cmn: "冬季食單", en: "Winter food list" },
+      ],
+    },
     yue: {
       kicker: "時令飲食 · 隨息居",
       intro: "清代王士雄嘅《隨息居飲食譜》，記錄咗好多日常食材嘅性味。立冬前後天氣轉寒，栗同乾棗係書中常見嘅秋冬果食，以下係原文，同一個屋企做得到嘅食法。",
@@ -312,6 +348,17 @@ export const JIEQI_FOOD: Record<string, { yue: SeasonFood; cmn: SeasonFood; en: 
 
   小雪: {
     urls: ["https://ctext.org/wiki.pl?chapter=903886&if=gb", "https://jicheng.tw/tcm/book/%E9%9A%A8%E6%81%AF%E5%B1%85%E9%A3%B2%E9%A3%9F%E8%AD%9C/index.html"],
+    relatedDiet: {
+      lead: {
+        yue: "如果想再睇呢個冬天其他時令食材嘅性味同煮法，或者小雪嘅家常湯水同茶飲，可以去「四時調攝」了解多啲。",
+        cmn: "如果想再看這個冬天其他時令食材的性味與做法，或者小雪的家常湯水和茶飲，可以到「四時調攝」了解更多。",
+        en: "If you would like to see other winter seasonal ingredients and how they are prepared, or simple Minor Snow soups and teas, you can learn more at “Four Seasons Attunement”.",
+      },
+      links: [
+        { href: "https://tcmmacau.github.io/yangsheng/suixi/?season=winter", yue: "冬季食單", cmn: "冬季食單", en: "Winter food list" },
+        { href: "https://tcmmacau.github.io/yangsheng/shiling/#xiaoxue", yue: "小雪食譜同茶飲", cmn: "小雪食譜與茶飲", en: "Minor Snow recipes and teas" },
+      ],
+    },
     yue: {
       kicker: "時令飲食 · 隨息居",
       intro: "清代王士雄嘅《隨息居飲食譜》，記錄咗好多日常食材嘅性味。小雪前後天氣再涼，胡桃同生薑係書中常見、澳門屋企又易買到嘅暖食材料，以下係書中原文，同一個屋企做得到嘅食法。",

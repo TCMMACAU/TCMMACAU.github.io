@@ -84,6 +84,19 @@ function JieqiPage() {
                 </div>
                 <p className="mt-5 text-xs leading-relaxed text-muted">{F.note}</p>
                 <p className="mt-2 text-xs text-muted">{F.source}</p>
+                {foodEntry?.relatedDiet ? (
+                  <p className="mt-6 leading-relaxed">
+                    {foodEntry.relatedDiet.lead[lang]}{" "}
+                    {foodEntry.relatedDiet.links.map((l, i) => (
+                      <span key={l.href}>
+                        {i > 0 ? " " : null}
+                        <a href={l.href} className="font-serif text-accent no-underline">
+                          {l[lang]}
+                        </a>
+                      </span>
+                    ))}
+                  </p>
+                ) : null}
               </section>
             ) : null}
           </>
