@@ -451,6 +451,108 @@ export const JIEQI_FOOD: Record<string, { yue: SeasonFood; cmn: SeasonFood; en: 
     },
   },
 
+  大雪: {
+    urls: ["https://ctext.org/wiki.pl?chapter=903886&if=gb", "https://jicheng.tw/tcm/book/%E9%9A%A8%E6%81%AF%E5%B1%85%E9%A3%B2%E9%A3%9F%E8%AD%9C/index.html"],
+    relatedDiet: {
+      lead: {
+        yue: "如果想再睇呢個冬天其他時令食材嘅性味同煮法，或者大雪嘅家常湯水，可以去「四時調攝」了解多啲。",
+        cmn: "如果想再看這個冬天其他時令食材的性味與做法，或者大雪的家常湯水，可以到「四時調攝」了解更多。",
+        en: "If you would like to see other winter seasonal ingredients and how they are prepared, or simple Major Snow soups, you can learn more at “Four Seasons Attunement”.",
+      },
+      links: [
+        { href: "https://tcmmacau.github.io/yangsheng/suixi/?season=winter", yue: "冬季食單", cmn: "冬季食單", en: "Winter food list" },
+        { href: "https://tcmmacau.github.io/yangsheng/shiling/#daxue", yue: "大雪家常湯水", cmn: "大雪家常湯水", en: "Major Snow soups" },
+      ],
+    },
+    yue: {
+      kicker: "時令飲食 · 隨息居",
+      intro: "清代王士雄嘅《隨息居飲食譜》，記錄咗好多日常食材嘅性味。大雪前後夜再長、天氣再寒，藕同蓮子係書中常見、澳門屋企又易買到嘅材料，以下係書中原文，同一個屋企做得到嘅食法。",
+      foods: [
+        {
+          name: "藕",
+          img: "/foods/lotus-root.jpg",
+          quote: "「藕甘平。生食生津，行瘀止渴，除煩開胃，消食析酲……熟食補虛，養心生血，開胃舒郁，止瀉充飢……以肥白純甘者良。生食宜鮮嫩，煮食宜壯老……市中熟藕多雜穢物，故易糜爛，最不宜食，諸病皆忌。」",
+          explain: "書中話藕味甘、性平；生食偏清、熟食偏補。要揀肥白、味純甘嘅，煮食宜用較老嘅藕；亦提醒唔好買街外已經煮熟嗰啲，最好自家買鮮藕返嚟煮。",
+        },
+        {
+          name: "蓮子",
+          quote: "「藕實（即蓮子）鮮者甘平，清心養胃。……乾者甘溫，可生可熟，安神補氣，鎮逆止嘔……但性澀滯氣，生食須細嚼，熟食須開水泡，剝衣挑心煨極爛。凡外感前後、瘧疸疳痔、氣鬱痞脹、溺赤便秘、食不運化及新產後皆忌之。」",
+          explain: "書中話乾蓮子味甘、性溫，可以安神；熟食要先用開水浸，剝衣、挑心，再煨至軟爛。亦提醒外感前後、氣滯腹脹、消化唔好同產後初期嘅人唔宜。",
+        },
+      ],
+      recipe: {
+        title: "蓮子煨藕",
+        ingredients: ["鮮藕 1 節（約 200 克）", "乾蓮子 15 至 20 粒", "清水 適量", "冰糖 少許（可以唔放）"],
+        steps: [
+          "乾蓮子先用溫水浸約 1 小時，剝去外衣，挑走蓮心。",
+          "鮮藕洗淨，削皮，切厚片。",
+          "鍋入清水、蓮子同藕片，水蓋過面約一指，大火滾起轉中細火煨約 30 至 40 分鐘，至蓮子同藕都軟身。",
+          "想甜可以落少許冰糖再煨數分鐘；攤暖先食，連汁一齊飲。",
+        ],
+      },
+      note: "以上係傳統飲食文化介紹，唔係食療處方，亦唔保證有任何效果。飲食因人而異，有病情或者食緊藥，請先問醫師。",
+      source: "原文出處：王士雄《隨息居飲食譜》果食類「藕」「藕實」。",
+    },
+    cmn: {
+      kicker: "時令飲食 · 隨息居",
+      intro: "清代王士雄的《隨息居飲食譜》，記錄了許多日常食材的性味。大雪前後夜更長、天氣更寒，藕與蓮子是書中常見、澳門家裏又容易買到的材料，以下是書中原文，和一個在家做得到的食法。",
+      foods: [
+        {
+          name: "藕",
+          img: "/foods/lotus-root.jpg",
+          quote: "「藕甘平。生食生津，行瘀止渴，除煩開胃，消食析酲……熟食補虛，養心生血，開胃舒郁，止瀉充飢……以肥白純甘者良。生食宜鮮嫩，煮食宜壯老……市中熟藕多雜穢物，故易糜爛，最不宜食，諸病皆忌。」",
+          explain: "書中說藕味甘、性平；生食偏清、熟食偏補。要挑肥白、味純甘的，煮食宜用較老的藕；也提醒不要買街上已經煮熟的，最好自己買鮮藕回家煮。",
+        },
+        {
+          name: "蓮子",
+          quote: "「藕實（即蓮子）鮮者甘平，清心養胃。……乾者甘溫，可生可熟，安神補氣，鎮逆止嘔……但性澀滯氣，生食須細嚼，熟食須開水泡，剝衣挑心煨極爛。凡外感前後、瘧疸疳痔、氣鬱痞脹、溺赤便秘、食不運化及新產後皆忌之。」",
+          explain: "書中說乾蓮子味甘、性溫，可以安神；熟食要先用開水浸泡，剝衣、挑心，再煨至軟爛。也提醒外感前後、氣滯腹脹、消化不好和產後初期的人不宜。",
+        },
+      ],
+      recipe: {
+        title: "蓮子煨藕",
+        ingredients: ["鮮藕 1 節（約 200 克）", "乾蓮子 15 至 20 粒", "清水 適量", "冰糖 少許（可不放）"],
+        steps: [
+          "乾蓮子先用溫水浸泡約 1 小時，剝去外衣，挑去蓮心。",
+          "鮮藕洗淨，削皮，切成厚片。",
+          "鍋中放入清水、蓮子與藕片，水蓋過面約一指，大火煮開後轉中小火煨約 30 至 40 分鐘，至蓮子與藕都變軟。",
+          "想甜可加少許冰糖再煨數分鐘；放至溫熱再吃，連汁一起喝。",
+        ],
+      },
+      note: "以上是傳統飲食文化介紹，不是食療處方，也不保證任何效果。飲食因人而異，有病情或正在服藥，請先問醫師。",
+      source: "原文出處：王士雄《隨息居飲食譜》果食類「藕」「藕實」。",
+    },
+    en: {
+      kicker: "Seasonal food · Suixiju",
+      intro: "The Qing-dynasty doctor Wang Shixiong's Suixiju Yinshipu (隨息居飲食譜) records the nature and flavour of many everyday foods. Around Major Snow the nights grow longer and the weather colder; lotus root and lotus seed are common ingredients in the book and easy to find in a Macau kitchen. Below are the book's original words, and one way of preparing them that can be done at home.",
+      foods: [
+        {
+          name: "Lotus root",
+          img: "/foods/lotus-root.jpg",
+          quote: "「藕甘平。生食生津，行瘀止渴，除煩開胃，消食析酲……熟食補虛，養心生血，開胃舒郁，止瀉充飢……以肥白純甘者良。生食宜鮮嫩，煮食宜壯老……市中熟藕多雜穢物，故易糜爛，最不宜食，諸病皆忌。」",
+          explain: "The book says lotus root is sweet and neutral in nature; eaten raw it is more clearing, cooked it is more tonic. Choose ones that are plump, white and purely sweet; older, sturdier roots are better for cooking. It also warns against buying ready-cooked lotus root from the street, and recommends buying fresh root and cooking it at home.",
+        },
+        {
+          name: "Lotus seed",
+          quote: "「藕實（即蓮子）鮮者甘平，清心養胃。……乾者甘溫，可生可熟，安神補氣，鎮逆止嘔……但性澀滯氣，生食須細嚼，熟食須開水泡，剝衣挑心煨極爛。凡外感前後、瘧疸疳痔、氣鬱痞脹、溺赤便秘、食不運化及新產後皆忌之。」",
+          explain: "The book says dried lotus seed is sweet and warm in nature, and may calm the spirit; for cooking it should first be soaked in boiled water, then the skin peeled and the core removed, and simmered until very soft. It also warns that people around an external illness, with qi stagnation and abdominal fullness, poor digestion, or in the early period after childbirth should avoid it.",
+        },
+      ],
+      recipe: {
+        title: "Lotus Root Simmered with Lotus Seeds",
+        ingredients: ["1 section of fresh lotus root (about 200 g)", "15 to 20 dried lotus seeds", "Water as needed", "A little rock sugar (optional)"],
+        steps: [
+          "Soak the dried lotus seeds in warm water for about 1 hour, peel off the outer skin, and remove the core.",
+          "Wash the fresh lotus root, peel it, and cut it into thick slices.",
+          "Put the water, lotus seeds and lotus-root slices in a pot, covering by about a finger's width; bring to a boil, then simmer on medium-low for about 30 to 40 minutes, until both the seeds and the root are soft.",
+          "Add a little rock sugar and simmer a few more minutes if you like; let cool until warm before eating, and drink the broth with it.",
+        ],
+      },
+      note: "The above introduces traditional food culture. It is not a dietary-therapy prescription and does not guarantee any effect. Food affects people differently; if you have a medical condition or are taking medication, please ask a doctor first.",
+      source: "Source: Wang Shixiong, Suixiju Yinshipu (隨息居飲食譜), fruit section, \u201cLotus root\u201d and \u201cLotus seed\u201d (藕實).",
+    },
+  },
+
 };
 
 export type JieqiArticle = {
@@ -613,4 +715,42 @@ export const JIEQI_ARTICLES: Record<string, JieqiArticle> = {
     },
   },
 
+
+  大雪: {
+    room: "/anmei",
+    card: "/jieqi/daxue",
+    yue: {
+      title: "大雪：雪已盛，可以再靜一靜",
+      paras: [
+        "大雪係冬天第三個節氣。《月令七十二候集解》講：「大雪，十一月節。大者，盛也。至此而雪盛矣。」又記三候：鶡鴠不鳴、虎始交、荔挺出。小雪仲話雪未盛大，到呢個節氣就話盛咗；其中一候「鶡鴠不鳴」，係話呢種鳥感應到陰氣盛極，收聲唔叫。",
+        "喺澳門依然未必見大雪，但夜再長、天再黑得早，人更容易捧住部電話睇到夜深，或者不覺意同人比較自己過得點。想靜一靜、想收一收，係常見嘅事，唔一定代表有問題。",
+        "《素問·四氣調神大論》講冬三月要「無擾乎陽」，又話「使志若伏若匿，若有私意，若已有得」。放喺今日，可以係少啲比較、少啲睇螢幕，等個心好似已經夠咁，唔使再向外搵；陰氣先有地方返。",
+        "如果近排主要係夜晚難以放下、眠淺或者越睇越精神，可以慢慢行入安寐，睇下安頓睡眠嘅做法。呢度係教育內容，唔係診斷；持續影響生活嘅話，請搵醫師面診。",
+      ],
+      roomLine: "進入安寐 →",
+      source: "引文：《月令七十二候集解》；《黃帝內經素問·四氣調神大論》。",
+    },
+    cmn: {
+      title: "大雪：雪已盛，可以再靜一靜",
+      paras: [
+        "大雪是冬天第三個節氣。《月令七十二候集解》說：「大雪，十一月節。大者，盛也。至此而雪盛矣。」又記三候：鶡鴠不鳴、虎始交、荔挺出。小雪還說雪未盛大，到這個節氣就說盛了；其中一候「鶡鴠不鳴」，是說這種鳥感應到陰氣盛極，收聲不叫。",
+        "在澳門依然未必見到大雪，但夜更長、天黑得更早，人更容易捧著電話看到夜深，或者不自覺跟別人比較自己過得怎樣。想靜一靜、想收一收，是常見的事，不一定代表有問題。",
+        "《素問·四氣調神大論》說冬三月要「無擾乎陽」，又說「使志若伏若匿，若有私意，若已有得」。放在今天，可以是少一點比較、少一點看螢幕，讓心像已經夠了那樣，不必再向外找；陰氣才有地方返回。",
+        "如果近來主要是夜晚難以放下、眠淺或者越看越精神，可以慢慢走進安寐，看看安頓睡眠的做法。這裏是教育內容，不是診斷；持續影響生活的話，請找醫師面診。",
+      ],
+      roomLine: "進入安寐 →",
+      source: "引文：《月令七十二候集解》；《黃帝內經素問·四氣調神大論》。",
+    },
+    en: {
+      title: "Major Snow: the snow is at its height, and it is all right to be a little quieter",
+      paras: [
+        "Major Snow is the third solar term of winter. The Yueling Qishier Hou Jijie (月令七十二候集解) says: \u201cMajor Snow, the eleventh-month term. \u2018Major\u2019 means abundant. By this point the snow is at its height.\u201d It also records three pentads: the he-dan bird no longer calls; tigers begin to pair; li-ting (a small iris-like plant) puts out shoots. Minor Snow still called the snow \u201cnot yet abundant\u201d; this term says it has become so. One pentad, \u201cthe he-dan no longer calls,\u201d means this bird, sensing yin at its peak, falls silent.",
+        "In Macau there may still be no heavy snow, yet the nights grow longer and dusk comes earlier. It becomes easier to keep looking at a phone late into the evening, or to catch oneself measuring a life against someone else's. Wanting to be quieter, and to draw in a little, is common and does not necessarily mean anything is wrong.",
+        "The Suwen's Sishi Tiaoshen Dalun (《素問·四氣調神大論》) says that in the three months of winter one should \u201cnot disturb yang,\u201d and also \u201ckeep the will as if hidden and concealed, as if holding a private thought, as if already having enough.\u201d In today's terms, that might mean less comparing and less screen time, so the heart can feel that it already has enough and need not keep searching outward; only then does yin have somewhere to return.",
+        "If lately the main thing is that evenings are hard to put down, sleep is thin, or looking at a screen leaves you more wakeful, you can walk slowly into Restful Sleep and look at ways of settling the night. This is educational content, not a diagnosis; if it keeps affecting your life, please see a doctor in person.",
+      ],
+      roomLine: "Enter Restful Sleep →",
+      source: "Quotations: Yueling Qishier Hou Jijie; Huangdi Neijing Suwen, Sishi Tiaoshen Dalun.",
+    },
+  },
 };
