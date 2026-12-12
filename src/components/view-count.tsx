@@ -23,6 +23,7 @@ const OTHER_SITE_PATHS = [
   ...["spring", "summer", "autumn", "winter"].map((r) => `/yangsheng/season/${r}/`),
   "/yangsheng/suixi/",
   "/yangsheng/notes/",
+  "/renshi/",
 ];
 
 // Returns the count; for non-required paths a 404 / error means 0.
