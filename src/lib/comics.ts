@@ -44,7 +44,7 @@ export const COMICS: readonly ComicEntry[] = [
   {
     id: "ten-windows-open",
     theme: "anshen",
-    image: "/comics/ten-windows-open.jpg?v=1",
+    image: "/comics/ten-windows-open.jpg?v=2",
     published: "2026-12-19",
     title: {
       yue: "個腦開咗十個窗 · 阿力同豆豆",
@@ -60,7 +60,7 @@ export const COMICS: readonly ComicEntry[] = [
   {
     id: "family-time-after-work",
     theme: "yali",
-    image: "/comics/family-time-after-work.jpg?v=1",
+    image: "/comics/family-time-after-work.jpg?v=2",
     published: "2026-11-28",
     title: {
       yue: "放工，將時間留比家人 · 阿力同豆豆",
@@ -76,7 +76,7 @@ export const COMICS: readonly ComicEntry[] = [
   {
     id: "breath-for-sleep",
     theme: "anmei",
-    image: "/comics/breath-for-sleep.jpg?v=4",
+    image: "/comics/breath-for-sleep.jpg?v=5",
     published: "2026-11-21",
     title: {
       yue: "用呼吸調節睡眠 · 阿力同豆豆",
@@ -92,7 +92,7 @@ export const COMICS: readonly ComicEntry[] = [
   {
     id: "fangxia-let-go",
     theme: "jieyu",
-    image: "/comics/fangxia-let-go.jpg?v=1",
+    image: "/comics/fangxia-let-go.jpg?v=2",
     published: "2026-11-07",
     title: {
       yue: "放下 · 阿力同豆豆",
@@ -108,7 +108,7 @@ export const COMICS: readonly ComicEntry[] = [
   {
     id: "cloud-no-rush",
     theme: "anshen",
-    image: "/comics/cloud-no-rush.jpg?v=1",
+    image: "/comics/cloud-no-rush.jpg?v=2",
     published: "2026-11-01",
     title: {
       yue: "學識放下，孑然一身 · 阿力同豆豆",
@@ -124,7 +124,7 @@ export const COMICS: readonly ComicEntry[] = [
   {
     id: "office-kids-loosen-up",
     theme: "yali",
-    image: "/comics/office-kids-loosen-up.jpg?v=2",
+    image: "/comics/office-kids-loosen-up.jpg?v=3",
     published: "2026-10-25",
     title: {
       yue: "打工仔，放鬆啲 · 阿力同豆豆",
