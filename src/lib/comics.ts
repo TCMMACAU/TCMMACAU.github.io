@@ -42,6 +42,22 @@ export const COMIC_THEME_ROOM: Record<ComicTheme, "/anshen" | "/jieyu" | "/anmei
  */
 export const COMICS: readonly ComicEntry[] = [
   {
+    id: "ten-windows-open",
+    theme: "anshen",
+    image: "/comics/ten-windows-open.jpg?v=1",
+    published: "2026-12-19",
+    title: {
+      yue: "個腦開咗十個窗 · 阿力同豆豆",
+      cmn: "腦子開了十個窗 · 阿力與豆豆",
+      en: "Ten windows open in my head · Alex & Dodo",
+    },
+    alt: {
+      yue: "四格漫畫：夜晚睡房，阿力坐喺床上，頭頂飄住好多細窗，話咁多嘢煩㗎！豆豆喺床邊抬頭望住啲窗，話個腦……開咗十個窗？阿力喺紙上寫低，話寫低，放低，摺埋，唔好諗......最後阿力挨住枕頭，摺好嘅紙放喺床頭櫃，話……聽朝先再睇。",
+      cmn: "四格漫畫：夜晚睡房，阿力坐在床上，頭頂飄著好多細窗，說這麼多事好煩啊！豆豆在床邊抬頭望著那些窗，說腦子……開了十個窗？阿力在紙上寫下，說寫下來，放下，摺起來，別再想......最後阿力靠著枕頭，摺好的紙放在床頭櫃，說……明早再看。",
+      en: "Four-panel comic: At night in the bedroom, Alex sits up in bed with many small windows floating above, saying so many things are bothering him. Dodo, at the bedside, looks up at the windows and asks if his head has opened ten windows. Alex writes the worries down, saying write it down, put it down, fold it up, and don’t think. Finally Alex leans on the pillow, the folded paper on the bedside table, and says he will look again in the morning.",
+    },
+  },
+  {
     id: "family-time-after-work",
     theme: "yali",
     image: "/comics/family-time-after-work.jpg?v=1",
