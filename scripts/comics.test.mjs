@@ -90,7 +90,7 @@ test("yali room no longer embeds the comic section", () => {
 test("homepage mounts HomeComic and links to the archive", () => {
   assert.match(read("src/routes/index.tsx"), /HomeComic/);
   const home = read("src/components/home-comic.tsx");
-  assert.match(home, /逢周六更新|Updates every Saturday/);
+  assert.match(home, /不定期更新|Updated occasionally/);
   assert.match(home, /睇過往四格/);
   assert.match(home, /to="\/comics"/);
 });

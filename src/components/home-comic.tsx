@@ -10,21 +10,21 @@ import {
 const UI = {
   yue: {
     kicker: "四格漫畫",
-    badge: "逢周六更新",
+    badge: "不定期更新",
     thisWeek: (room: string) => `本期：${room}`,
     roomGo: (room: string) => `去${room} →`,
     archive: "睇過往四格 →",
   },
   cmn: {
     kicker: "四格漫畫",
-    badge: "逢周六更新",
+    badge: "不定期更新",
     thisWeek: (room: string) => `本期：${room}`,
     roomGo: (room: string) => `去${room} →`,
     archive: "看過往四格 →",
   },
   en: {
     kicker: "Four-panel comic",
-    badge: "Updates every Saturday",
+    badge: "Updated occasionally",
     thisWeek: (room: string) => `This week: ${room}`,
     roomGo: (room: string) => `Go to ${room} →`,
     archive: "Past comics →",
